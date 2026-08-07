@@ -1,9 +1,3 @@
-## GitHub初心者なので使い方から
-git add .
-git commit -m "Initialize Python study repository"
-git remote add origin git@github.com:kamikami-sei/python-study.git
-git push -u origin main
-
 ## 変数
 
 Pythonでは変数宣言時に型を書く必要がない．
